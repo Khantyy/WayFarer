@@ -1,0 +1,17 @@
+assets/
+├── images/
+│   ├── app_icon.png
+│   ├── app_icon_foreground.png
+│   ├── splash.png
+│   ├── splash_dark.png
+│   ├── logo.png
+│   └── background.jpg
+├── icons/
+│   ├── bus.svg
+│   ├── seat.svg
+│   └── ticket.svg
+└── fonts/
+    ├── Poppins-Regular.ttf
+    ├── Poppins-Medium.ttf
+    ├── Poppins-SemiBold.ttf
+    └── Poppins-Bold.ttf
